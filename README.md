@@ -18,3 +18,7 @@ Hazırlama komutu yerel dosya bağlantılarını kontrol eder. Eksik bir görsel
 ## Eksik dosyaların tamamlanması
 
 `Trocki22 - Eksik dosyalari topluca al` iş akışı, mevcut sitedeki eksik `assets` dosyalarını almayı dener. Tüm dosyalar bulunursa depoya kaydeder. Bulunamayan dosyalar aktarım raporunda belirtilir.
+
+## Troçki-Cafe proje sayfası
+
+`projeler.html` kartı `trocki-cafe.html` kullanım/kurulum sayfasına açılır. PNG ve SVG karekodlar güncel uygulamanın GitHub Pages adresini içerir. `assets/downloads/trocki-cafe-web.zip`, 2 Aralık 2026 tarihli hazırlanmış web sürümünün anlık kopyasıdır; `SURUM.txt` dosyasında kaynak commit kayıtlıdır. Paket uygulama kurucusu değildir. İndirme sayfasında Supabase kurulumu ve normal tarayıcı kullanımının kurulum gerektirmediği açıklanır. İndirme dosyaları `assets` altında olduğundan mevcut site hazırlama betiğiyle birlikte yayınlanır.

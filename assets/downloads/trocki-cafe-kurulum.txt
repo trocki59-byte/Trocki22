@@ -1,0 +1,72 @@
+TROÇKİ-CAFE — KULLANIM VE KURULUM REHBERİ
+Web sürümü • 2 Aralık 2026
+
+UYGULAMAYI AÇ
+https://trocki59-byte.github.io/trocki-cafe/
+
+KURULUM VE İNDİRME SAYFASI
+https://trocki22.com.tr/trocki-cafe
+
+1. TARAYICIDAN KULLANIM
+Telefon, tablet veya bilgisayar tarayıcısında uygulamayı açın.
+Program indirmek veya bilgisayara kurmak gerekmez. İlk açılışta demo modu
+vardır. Demo kayıtları sadece o tarayıcıda saklanır; cihazlar arasında
+paylaşılmaz. Örnek ürünler ve fiyatlar gerçek menünüz değildir.
+
+2. TELEFON ANA EKRANINA EKLEME
+Android / Chrome: tarayıcı menüsü → Ana ekrana ekle.
+iPhone / Safari: Paylaş → Ana Ekrana Ekle.
+Bu işlem bir kısayol oluşturur; internetten bağımsız çalışma sağlamaz.
+
+3. KASA VE GARSONLARI ORTAK SİSTEME BAĞLAMA
+- https://supabase.com/dashboard adresinde yeni bir proje oluşturun.
+  Kullanım kotası ve ücretleri seçtiğiniz Supabase planına bağlıdır.
+- SQL Editor → New query açın. Paketteki setup.sql dosyasının tamamını
+  yapıştırıp bir kez Run ile çalıştırın. Yeni proje içindir; var olan
+  kuruluma tekrar uygulamayın.
+- Authentication → Users → Add user bölümünden ilk yönetici için
+  e-posta/şifreli, doğrulanmış kullanıcı oluşturun. UUID değerini alın.
+- SQL Editor'de KULLANICI_UUID yerine bu değeri yazarak çalıştırın:
+
+insert into private.staff (id, name, role)
+values ('KULLANICI_UUID', 'Yönetici', 'manager');
+
+- Projenin Connect / API Keys bölümünden proje URL'sini ve publishable key
+  değerini alın. Secret veya service_role anahtarı kullanmayın.
+- Uygulama → Ortak sisteme bağlan → Proje Bilgilerini Gir bölümüne URL ve
+  yayınlanabilir anahtarı yazın. Her cihazda aynı proje bilgilerini girin.
+- Yönetici hesabıyla giriş yapın. Garson ve kasiyerleri de Authentication
+  bölümünde oluşturun; sonra uygulamada Ayarlar → Personel Ekle bölümünde
+  kullanıcı UUID'si, adı ve yetkisini kaydedin.
+- Personeller kendi e-posta/şifresiyle giriş yapsın.
+- Garson hesabıyla masaya çay ekleyin; kasa ekranında yaklaşık 3 saniye
+  içinde göründüğünü kontrol edin. Parçalı ödeme ve hesabı kapatmayı iki
+  cihazdan kontrol etmeden gerçek servise başlamayın.
+
+YETKİLER
+Garson: masa ve sipariş, adet artırma.
+Kasiyer: sipariş, adet azaltma/iptal, nakit/kart ödeme kaydı, raporlar.
+Yönetici: tüm işlemler, ürün/fiyat, masa sayısı ve personel yetkileri.
+
+4. İNDİRİLEN ZIP PAKETİ NE İÇİNDİR?
+ZIP, hazırlanmış statik web dosyalarıdır; Windows/Android kurulum dosyası
+veya APK değildir. Kendi sitenizde barındırmak isterseniz ZIP'i açıp
+index.html ve yanındaki assets, images, app-icon.png, setup.sql dosyalarını
+aynı dizin yapısını koruyarak HTTPS destekli bir statik barındırmaya yükleyin.
+index.html dosyasına yerelde çift tıklamak desteklenen kullanım değildir;
+uygulamayı HTTP/HTTPS üzerinden açın. Kendi alan adınızdan açılan uygulamada
+Supabase proje bilgilerini yeniden girin. Demo kayıtları ve giriş oturumları
+alan adına/tarayıcıya özeldir, başka adrese otomatik taşınmaz.
+
+İndirme paketinin tarihi bir anlık sürümdür. Güncel sürüm için uygulama
+bağlantısını kullanın. Kaynak kod ve güncellemeler:
+https://github.com/trocki59-byte/trocki-cafe
+
+5. ÖNEMLİ KULLANIM BİLGİLERİ
+- Gerçek çok cihazlı kullanım için internet ve Supabase bağlantısı gerekir.
+- Kart seçeneği, kasada/POS cihazında alınan ödemenin kaydıdır. Uygulama
+  karttan para çekmez; online ödeme veya harici POS entegrasyonu içermez.
+- Bağlantı sırasında bir işlemin sonucu belirsizse 'Tekrar Dene' düğmesini
+  kullanın. Bekleyen işlem sonuçlanmadan aynı ödemeyi yeniden oluşturmayın.
+- Tema (sıcak/açık/koyu) ve bağlantı ayarları cihaz bazında saklanır.
+- Yedekleme ve saklama politikasını Supabase projenizde yapılandırın.
