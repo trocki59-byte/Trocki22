@@ -1,5 +1,5 @@
 TROÇKİ-CAFE — KULLANIM VE KURULUM REHBERİ
-Web sürümü • 2 Aralık 2026
+Kurulabilir web sürümü (PWA) • 2 Aralık 2026
 
 UYGULAMAYI AÇ
 https://trocki59-byte.github.io/trocki-cafe/
@@ -16,10 +16,17 @@ ekranında Bağlantı Ayarları → Bu cihazı deneme moduna al seçeneğini kul
 Demo kayıtları sadece o tarayıcıda saklanır; cihazlar arasında paylaşılmaz.
 Örnek ürünler ve fiyatlar gerçek menünüz değildir.
 
-2. TELEFON ANA EKRANINA EKLEME
-Android / Chrome: tarayıcı menüsü → Ana ekrana ekle.
+2. BİLGİSAYAR VE ANDROID'E KURULUM (PWA)
+Bilgisayar: Chrome veya Edge ile uygulamayı açın. Üst bölümdeki
+Uygulamayı Yükle düğmesine basıp tarayıcıdaki Yükle onayını verin.
+Kurulum simgesi adres çubuğunda da görünebilir.
+Android / Chrome: Yükle düğmesini veya tarayıcı menüsündeki
+Uygulamayı yükle / Ana ekrana ekle seçeneğini kullanın.
 iPhone / Safari: Paylaş → Ana Ekrana Ekle.
-Bu işlem bir kısayol oluşturur; internetten bağımsız çalışma sağlamaz.
+Kurulduğunda kendi penceresinde açılır; mevcut hesabınızla giriş yaparsınız.
+Canlı sürüm aynı Supabase veritabanını kullanır. Sipariş ve ödeme için
+internet gerekir. Çevrimdışı açılış bağlantı açıklaması gösterir; çevrimdışı
+satış kuyruğu yoktur. Bu sürüm EXE veya APK yükleyicisi değildir.
 
 3. KASA VE GARSONLARI ORTAK SİSTEME BAĞLAMA
 - https://supabase.com/dashboard adresinde yeni bir proje oluşturun.
@@ -52,9 +59,10 @@ Kasiyer: sipariş, adet azaltma/iptal, nakit/kart ödeme kaydı, raporlar.
 Yönetici: tüm işlemler, ürün/fiyat, masa sayısı ve personel yetkileri.
 
 4. İNDİRİLEN ZIP PAKETİ NE İÇİNDİR?
-ZIP, hazırlanmış statik web dosyalarıdır; Windows/Android kurulum dosyası
+ZIP, kurulabilir web (PWA) için hazırlanmış statik dosyalardır; Windows/Android kurulum dosyası
 veya APK değildir. Kendi sitenizde barındırmak isterseniz ZIP'i açıp
-index.html ve yanındaki assets, images, app-icon.png, setup.sql dosyalarını
+index.html ve yanındaki assets, images, icons, manifest.webmanifest, sw.js,
+offline.html, app-icon.png ve setup.sql dosyalarını
 aynı dizin yapısını koruyarak HTTPS destekli bir statik barındırmaya yükleyin.
 index.html dosyasına yerelde çift tıklamak desteklenen kullanım değildir;
 uygulamayı HTTP/HTTPS üzerinden açın. Kendi alan adınızdan açılan uygulamada

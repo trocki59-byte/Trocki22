@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="description" content="Troçki-Cafe: kafe masaları, siparişler ve kasa yönetimi. Web uygulamasını açın, karekodu ve ZIP paketini indirin, ortak sistem kurulumunu öğrenin.">
+  <meta name="description" content="Troçki-Cafe: kafe masaları, siparişler ve kasa yönetimi. Windows ve Android’e kurulabilen uygulamayı açın, karekodu ve ZIP paketini indirin, ortak sistem kurulumunu öğrenin.">
   <title>Troçki-Cafe · Kullanım, Kurulum ve İndirme · TROÇKİ22</title>
   <link rel="canonical" href="https://trocki22.com.tr/trocki-cafe">
   <link rel="icon" type="image/png" href="assets/images/trocki-cafe-icon.png">
@@ -45,7 +45,7 @@
         <a class="cafe-button" href="assets/downloads/trocki-cafe-web.zip" download>Web Paketini İndir (ZIP)</a>
         <a class="cafe-text-link" href="#kurulum">Kullanım ve Kurulum</a>
       </div>
-      <p class="cafe-meta">Tarayıcıdan kullanım için kurulum gerekmez. ZIP paketi kendi sitenizde barındırmak içindir.</p>
+      <p class="cafe-meta">Tarayıcıdan açın veya uygulamadaki Yükle düğmesiyle bilgisayarınıza ve Android telefonunuza kurun. ZIP paketi kendi sitenizde barındırmak içindir.</p>
     </div>
     <img class="cafe-hero-icon" src="assets/images/trocki-cafe-icon.png" alt="Üzerinde siyah Troçki Cafe yazısı bulunan gerçekçi porselen kahve fincanı" width="1280" height="1280" fetchpriority="high">
   </section>
@@ -65,7 +65,7 @@
         <p class="eyebrow">ADIM ADIM</p><h2 id="kurulum-title">Kullanım ve kurulum</h2>
         <ol class="cafe-steps">
           <li><h3>Hemen kullanmaya başlayın</h3><p><a href="https://trocki59-byte.github.io/trocki-cafe/" target="_blank" rel="noopener">Uygulamayı açın</a> veya karekodu telefonunuzla okutun. Masa seçin, menüden ürün ekleyin ve <strong>Siparişi Kaydet</strong> düğmesine basın. Canlı sürüm personel girişiyle açılır. Ekranları denemek için Bağlantı Ayarları bölümünden deneme moduna geçebilirsiniz.</p></li>
-          <li><h3>Telefon ana ekranına ekleyin</h3><p><strong>Android / Chrome:</strong> tarayıcı menüsü → Ana ekrana ekle.<br><strong>iPhone / Safari:</strong> Paylaş → Ana Ekrana Ekle.</p><p>Bu bir web kısayoludur; çevrimdışı çalışma sağlamaz. Kullanım için internet bağlantısı gerekir.</p></li>
+          <li><h3>Bilgisayar ve Android’e kurun</h3><p><strong>Bilgisayar:</strong> Chrome veya Edge ile uygulamayı açın. Üst bölümdeki <strong>Uygulamayı Yükle</strong> düğmesine basıp tarayıcının <strong>Yükle</strong> onayını verin. Kurulum simgesi adres çubuğunda da görünebilir.</p><p><strong>Android:</strong> Chrome’da uygulamayı açın, <strong>Yükle</strong> düğmesine dokunun. İstem görünmezse tarayıcı menüsündeki <strong>Uygulamayı yükle / Ana ekrana ekle</strong> seçeneğini kullanın.<br><strong>iPhone / iPad:</strong> Safari → Paylaş → Ana Ekrana Ekle.</p><p>Kurulduğunda fincan simgesinden kendi penceresinde açılır. Mevcut personel hesabınız ve aynı Supabase veritabanı kullanılır. Sipariş ve ödeme işlemleri için internet gerekir; çevrimdışı açılışta bağlantı açıklaması gösterilir.</p></li>
           <li><h3>Ortak veritabanını hazırlayın</h3><p><a href="https://supabase.com/dashboard" target="_blank" rel="noopener">Supabase</a> üzerinde yeni bir proje oluşturun. Plan ücretleri ve kullanım sınırları seçtiğiniz hizmete bağlıdır. <strong>SQL Editor → New query</strong> açın; aşağıdaki dosyanın tamamını yapıştırıp <strong>Run</strong> ile bir kez çalıştırın.</p><a class="cafe-button" href="assets/downloads/trocki-cafe-setup.sql" download="trocki-cafe-setup.sql">Veritabanı Dosyasını İndir (SQL)</a><p class="cafe-meta">Yeni proje içindir. Kurulu veritabanında tekrar çalıştırmayın.</p></li>
           <li><h3>İlk yönetici hesabını oluşturun</h3><p>Supabase’de <strong>Authentication → Users → Add user</strong> bölümünden e-posta/şifreli, doğrulanmış bir kullanıcı oluşturun. Kullanıcı UUID değerini kopyalayın. SQL Editor’de aşağıdaki sorguyu, UUID’yi değiştirerek çalıştırın:</p><pre><code>insert into private.staff (id, name, role)
 values ('KULLANICI_UUID', 'Yönetici', 'manager');</code></pre></li>
@@ -76,8 +76,8 @@ values ('KULLANICI_UUID', 'Yönetici', 'manager');</code></pre></li>
       </section>
       <section class="cafe-panel" id="indirme" aria-labelledby="indirme-title">
         <p class="eyebrow">DOSYALAR SİZDE DE OLSUN</p><h2 id="indirme-title">İndirme paketi nasıl kullanılır?</h2>
-        <p>ZIP paketi, hazırlanmış web dosyalarını ve kurulum rehberini içerir. <strong>EXE veya APK değildir.</strong> Uygulamayı normal kullanmak için indirmeniz gerekmez.</p>
-        <ol><li>ZIP dosyasını açın.</li><li><code>index.html</code>, <code>assets</code>, <code>images</code>, ikon ve SQL dosyalarını aynı dizin yapısını koruyarak HTTPS destekli bir statik barındırmaya yükleyin.</li><li>Uygulamayı yayın adresinden açın. Yerelde <code>index.html</code> dosyasına çift tıklayarak açmak yerine HTTP/HTTPS üzerinden kullanın.</li><li>Yeni alan adında Supabase proje bilgilerini yeniden girin. Demo verileri ve oturumlar başka adrese otomatik taşınmaz.</li></ol>
+        <p>ZIP paketi, kurulabilir web (PWA) dosyalarını ve kurulum rehberini içerir. <strong>EXE veya APK değildir.</strong> Uygulamayı normal kullanmak için indirmeniz gerekmez.</p>
+        <ol><li>ZIP dosyasını açın.</li><li><code>index.html</code>, <code>assets</code>, <code>images</code>, <code>icons</code>, <code>manifest.webmanifest</code>, <code>sw.js</code>, çevrimdışı sayfa, ikon ve SQL dosyalarını aynı dizin yapısını koruyarak HTTPS destekli bir statik barındırmaya yükleyin.</li><li>Uygulamayı yayın adresinden açın. Yerelde <code>index.html</code> dosyasına çift tıklayarak açmak yerine HTTP/HTTPS üzerinden kullanın.</li><li>Yeni alan adında Supabase proje bilgilerini yeniden girin. Demo verileri ve oturumlar başka adrese otomatik taşınmaz.</li></ol>
         <div class="cafe-actions"><a class="cafe-button cafe-primary" href="assets/downloads/trocki-cafe-web.zip" download>Web Paketini İndir (ZIP)</a><a class="cafe-button" href="assets/downloads/trocki-cafe-kurulum.txt" download>Kurulum Rehberini İndir (TXT)</a></div>
         <p class="cafe-meta">Paket: 2 Aralık 2026 sürümünün anlık kopyası. En güncel sürüm için uygulama bağlantısını kullanın.</p>
         <p><a href="https://github.com/trocki59-byte/trocki-cafe" target="_blank" rel="noopener">GitHub kaynak kodu ve güncellemeler</a></p>
@@ -92,7 +92,7 @@ values ('KULLANICI_UUID', 'Yönetici', 'manager');</code></pre></li>
         <a class="cafe-text-link" href="assets/images/trocki-cafe-qr.svg" download="trocki-cafe-karekod.svg">Baskı için SVG indir</a>
         <p class="cafe-qr-address">trocki59-byte.github.io/trocki-cafe/</p>
       </section>
-      <section class="cafe-panel cafe-summary"><h2>Bir bakışta</h2><dl><div><dt>Sürüm</dt><dd>Web</dd></div><div><dt>Cihazlar</dt><dd>Telefon, tablet, bilgisayar</dd></div><div><dt>Kurulum</dt><dd>Tarayıcıda gerekmez</dd></div><div><dt>Ortak kullanım</dt><dd>Supabase bağlantısıyla</dd></div><div><dt>Temalar</dt><dd>Açık, sıcak, koyu</dd></div><div><dt>İndirme</dt><dd>Statik web paketi (ZIP)</dd></div></dl></section>
+      <section class="cafe-panel cafe-summary"><h2>Bir bakışta</h2><dl><div><dt>Sürüm</dt><dd>Kurulabilir web (PWA)</dd></div><div><dt>Cihazlar</dt><dd>Telefon, tablet, bilgisayar</dd></div><div><dt>Kurulum</dt><dd>Bilgisayar ve Android’de Yükle düğmesi</dd></div><div><dt>Ortak kullanım</dt><dd>Supabase bağlantısıyla</dd></div><div><dt>Temalar</dt><dd>Açık, sıcak, koyu</dd></div><div><dt>İndirme</dt><dd>Statik web paketi (ZIP)</dd></div></dl></section>
     </aside>
   </div>
 </main>

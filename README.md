@@ -22,3 +22,5 @@ Hazırlama komutu yerel dosya bağlantılarını kontrol eder. Eksik bir görsel
 ## Troçki-Cafe proje sayfası
 
 `projeler.html` kartı `trocki-cafe.html` kullanım/kurulum sayfasına açılır. PNG ve SVG karekodlar güncel uygulamanın GitHub Pages adresini içerir. `assets/downloads/trocki-cafe-web.zip`, 2 Aralık 2026 tarihli hazırlanmış web sürümünün anlık kopyasıdır; `SURUM.txt` dosyasında kaynak commit kayıtlıdır. Paket uygulama kurucusu değildir. İndirme sayfasında Supabase kurulumu ve normal tarayıcı kullanımının kurulum gerektirmediği açıklanır. İndirme dosyaları `assets` altında olduğundan mevcut site hazırlama betiğiyle birlikte yayınlanır.
+
+Troçki-Cafe indirilebilir paketi PWA manifesti, servis çalışanı, çevrimdışı bağlantı ekranı ve kurulum ikonlarını da içerir. Güncel pakette kişisel kafenin varsayılan Supabase bağlantısı çıkarılmıştır; canlı uygulama aynı özel projeye bağlı kalır. Windows/Android kurulumu uygulamadaki Yükle düğmesiyle tarayıcı tarafından yapılır, ZIP bir EXE/APK yükleyicisi değildir.
