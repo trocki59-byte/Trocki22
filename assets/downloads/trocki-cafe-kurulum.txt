@@ -9,9 +9,12 @@ https://trocki22.com.tr/trocki-cafe
 
 1. TARAYICIDAN KULLANIM
 Telefon, tablet veya bilgisayar tarayıcısında uygulamayı açın.
-Program indirmek veya bilgisayara kurmak gerekmez. İlk açılışta demo modu
-vardır. Demo kayıtları sadece o tarayıcıda saklanır; cihazlar arasında
-paylaşılmaz. Örnek ürünler ve fiyatlar gerçek menünüz değildir.
+Program indirmek veya bilgisayara kurmak gerekmez. Canlı uygulama hazır
+ortak projeye bağlıdır ve personel girişiyle açılır. Tanıtım için giriş
+ekranında Bağlantı Ayarları → Bu cihazı deneme moduna al seçeneğini kullanın.
+İndirilen ZIP paketi ise kendi Supabase projeniz için genel demo sürümüdür.
+Demo kayıtları sadece o tarayıcıda saklanır; cihazlar arasında paylaşılmaz.
+Örnek ürünler ve fiyatlar gerçek menünüz değildir.
 
 2. TELEFON ANA EKRANINA EKLEME
 Android / Chrome: tarayıcı menüsü → Ana ekrana ekle.
