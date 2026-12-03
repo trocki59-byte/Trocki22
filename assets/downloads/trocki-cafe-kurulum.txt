@@ -81,3 +81,12 @@ https://github.com/trocki59-byte/trocki-cafe
   kullanın. Bekleyen işlem sonuçlanmadan aynı ödemeyi yeniden oluşturmayın.
 - Tema (sıcak/açık/koyu) ve bağlantı ayarları cihaz bazında saklanır.
 - Yedekleme ve saklama politikasını Supabase projenizde yapılandırın.
+
+
+GENİŞ ÜRÜN MENÜSÜ
+Standart pakette 13 kategori ve 105 ürün bulunur: poğaça çeşitleri, simit,
+açma, kıymalı/patatesli/peynirli börek, pizzalar, pastalar, kekler, tuzlu ve
+tatlı kurabiyeler, baklavalar, çaylar, 36 kahve çeşidi, şişe su ve içecekler.
+Fiyatlar başlangıç örnekleridir. Yönetici, Ürünler bölümünde ürünü açıp
+Fiyat alanını değiştirebilir. Börek ve baklava fiyatları ürün adında
+belirtilen porsiyon içindir. Ürün görselleri temsilidir.
